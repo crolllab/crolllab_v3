@@ -1577,7 +1577,7 @@
   type: paper
   image: https://onlinelibrary.wiley.com/cms/asset/65e27dd2-6e97-461e-8529-44c3c2e7fcd2/aje12888-fig-0003-m.jpg
   tags:
-  - Conservation
+  - Conservation genomics
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/eva.12490
@@ -1808,7 +1808,7 @@
   image: https://onlinelibrary.wiley.com/cms/asset/66adfc87-525c-4d81-b587-7616cd1a24ec/mec13916-fig-0001-m.png
   tags:
   - Fungicide resistance
-  - Rhychosporium
+  - Rhynchosporium
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/mec.14585
@@ -1896,7 +1896,7 @@
   type: paper
   image: /images/pub_images/16435.png
   tags:
-  - Rhynchosprium
+  - Rhynchosporium
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/mmi.13894
@@ -2036,7 +2036,7 @@
   type: paper
   image: https://onlinelibrary.wiley.com/cms/asset/ae49cc76-a181-4e8f-b4f5-b155e490ea0f/myc12296-fig-0003-m.png
   tags:
-  - Human pathogen
+  - Human pathogens
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/nph.14203
@@ -3448,29 +3448,6 @@
   - TEs
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.1101/2025.01.24.634825
-  title: "Wheat infection by\n                  <i>Fusarium graminearum</i>\n    \
-    \              species complex members is facilitated by a transcriptionally conserved\
-    \ non-ribosomal peptide synthetase gene cluster"
-  authors:
-  - Sabina Moser Tralamazza
-  - Mikkel Rank Nielsen
-  - Leen Nanchira Abraham
-  - Anna K. Atanasoff-Kardjalieff
-  - Gaetan Glauser
-  - "Jens Laurids S\xF8rensen"
-  - Lena Studt-Reinhold
-  - "Benedito Corr\xEAa"
-  - Daniel Croll
-  publisher: openRxiv
-  date: '2025-01-25'
-  link: https://doi.org/g825kr
-  type: preprint
-  image: /images/pub_images/634825.png
-  tags:
-  - bioRxiv
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.1128/mbio.02766-25
   title: A large European diversity panel reveals complex azole fungicide resistance
     gains of a major wheat pathogen
@@ -3921,6 +3898,7 @@
   image: /images/pub_images/764261.png
   tags:
   - bioRxiv
+  - software
   - TEs
   plugin: sources.py
   file: sources.yaml
@@ -3979,5 +3957,41 @@
   tags:
   - bioRxiv
   - Highlight
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.11.27.769689
+  title: Drivers of intraspecies mitochondrial genome evolution revealed by deep population
+    sequencing of a major fungal wheat pathogen
+  authors:
+  - Ivan Skakov
+  - Alice Feurtey
+  - Pavel Kravchenko
+  - Guido Puccetti
+  - Ophelie Gning
+  - Dmitry Knorre
+  - Daniel Croll
+  publisher: openRxiv
+  date: '2026-11-28'
+  link: https://doi.org/hct84c
+  type: preprint
+  image: /images/pub_images/769689.png
+  tags:
+  - bioRxiv
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.11.27.769675
+  title: "An expansive graph-based pangenome of the fungal wheat pathogen\n      \
+    \            <i>Zymoseptoria tritici</i>"
+  authors:
+  - Thomas Badet
+  - Ophelie Gning
+  - Daniel Croll
+  publisher: openRxiv
+  date: '2026-11-30'
+  link: https://doi.org/hct84d
+  type: preprint
+  image: /images/pub_images/769675.png
+  tags:
+  - bioRxiv
   plugin: sources.py
   file: sources.yaml
