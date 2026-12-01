@@ -9,6 +9,6 @@ nav:
 {% include search-box.html %}
 {% include search-info.html %}
 
-{% include tags.html tags="Highlight, bioRxiv, Review, Conservation genomics, Fungicide resistance, GMO detection, Human pathogens, Microbiome, Mycorrhizal fungi, TEs, Wheat blast, Zymoseptoria" %}
+{% include tags.html tags="Highlight, bioRxiv, Review, Armillaria, Book chapter, Conservation genomics, Cryphonectria, Epichloë, Ferns, Frogs, Fungicide resistance, Fusarium, GMO detection, Grapevine, Human pathogens, Microbiome, Mycorrhizal fungi, Parastagonospora, Rhynchosporium, Rice blast, TEs, Ustilago, Wheat blast, Zenodo, Zymoseptoria" %}
 
 {% include list.html data="citations" component="citation" style="rich" %}
