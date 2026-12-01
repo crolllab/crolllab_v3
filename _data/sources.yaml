@@ -339,7 +339,7 @@
   type: paper
   image: https://onlinelibrary.wiley.com/cms/asset/65e27dd2-6e97-461e-8529-44c3c2e7fcd2/aje12888-fig-0003-m.jpg
   tags: 
-    - Conservation
+    - Conservation genomics
 - id: doi:10.1111/eva.12490
   type: paper
   image: https://onlinelibrary.wiley.com/cms/asset/1d163999-6b33-436d-a303-296c2ad4ecef/eva12490-fig-0001-m.jpg
@@ -394,7 +394,7 @@
   image: https://onlinelibrary.wiley.com/cms/asset/66adfc87-525c-4d81-b587-7616cd1a24ec/mec13916-fig-0001-m.png
   tags: 
     - Fungicide resistance
-    - Rhychosporium
+    - Rhynchosporium
 - id: doi:10.1111/mec.14585
   type: paper
   image: https://onlinelibrary.wiley.com/cms/asset/34969f7b-59f0-48f3-8b0b-8f892b792132/mec14585-fig-0001-m.png
@@ -420,7 +420,7 @@
   type: paper
   image: /images/pub_images/16435.png
   tags: 
-    - Rhynchosprium
+    - Rhynchosporium
 - id: doi:10.1111/mmi.13894
   type: paper
   image: https://onlinelibrary.wiley.com/cms/asset/dcab7f8b-7400-48ff-932e-35056c36d1e7/mmi13894-fig-0001-m.png
@@ -456,7 +456,7 @@
   type: paper
   image: https://onlinelibrary.wiley.com/cms/asset/ae49cc76-a181-4e8f-b4f5-b155e490ea0f/myc12296-fig-0003-m.png
   tags: 
-    - Human pathogen
+    - Human pathogens
 - id: doi:10.1111/nph.14203
   type: review
   image: https://nph.onlinelibrary.wiley.com/cms/asset/65924045-396c-4508-8513-9686d5a5f3c3/nph14203-fig-0001-m.jpg
@@ -953,6 +953,7 @@
   image: /images/pub_images/764261.png
   tags:
     - bioRxiv
+    - software
     - TEs
 - id: doi:10.1094/PDIS-05-26-0912-RE
   type: paper
@@ -986,4 +987,4 @@
 #  image: /images/pub_images/.png
 #  tags:
 #   - bioRxiv
-#   - Highlight
+#   - software
