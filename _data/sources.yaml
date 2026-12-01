@@ -824,13 +824,11 @@
   tags: 
     - Highlight
     - TEs
-- id: doi:10.1101/2025.01.24.634825
-  type: preprint
+- id: doi:10.1371/journal.pgen.1012395
+  type: paper
   image: /images/pub_images/634825.png
   tags: 
-    - bioRxiv
-  tags: 
-    - bioRxiv
+    - Fusarium
 - id: doi:10.1128/mbio.02766-25
   type: paper
   image: /images/pub_images/644200.png 
@@ -970,8 +968,22 @@
   tags:
    - bioRxiv
    - Highlight
-### bioR effV
-### bioR Ivan 1st chap
-### bioR Thomas 27G
+- id: doi:10.64898/2026.11.27.769689
+  type: preprint
+  image: /images/pub_images/769689.png
+  tags:
+   - bioRxiv
+- id: doi:10.64898/2026.11.27.769675
+  type: preprint
+  image: /images/pub_images/769675.png
+  tags:
+   - bioRxiv
 ### bioR Wided
 ### bioR Hanna 2nd chap
+### bioR effV
+#- id: doi:10.64898/
+#  type: preprint
+#  image: /images/pub_images/.png
+#  tags:
+#   - bioRxiv
+#   - Highlight
