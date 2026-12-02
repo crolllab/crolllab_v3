@@ -6,6 +6,14 @@
 # - event:  conferences, retreats, lab social events
 # - other:  anything that doesn't fit above
 
+- date: "30 November 2026"
+  type: person
+  text: "We had to say goodbye to three amazing postdocs moving on to their next adventure. Thanks Toby, Sarai and Margaride for your amazing contributions!"
+
+- date: "1 October 2026"
+  type: person
+  text: "Welcome back Jeanne! She is our co-supervised PhD student also affiliated with Tatiana Giraud and Fanny Hartmann's lab"
+
 - date: "11 August 2026"
   type: person
   text: "A very warm welcome to Fatemeh Rad who joins us for a research stay from the University of Tehran. Very excited to host you!"
