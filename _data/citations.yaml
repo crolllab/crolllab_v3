@@ -3967,7 +3967,7 @@
   - Alice Feurtey
   - Pavel Kravchenko
   - Guido Puccetti
-  - Ophelie Gning
+  - "Oph\xE9lie Gning"
   - Dmitry Knorre
   - Daniel Croll
   publisher: openRxiv
@@ -3993,5 +3993,22 @@
   image: /images/pub_images/769675.png
   tags:
   - bioRxiv
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.11.30.770197
+  title: 'effectorVAR: a pipeline for tracking effector diversity and evolution across
+    fungal genomes'
+  authors:
+  - Ana Margarida Sampaio
+  - Benjamin Adjei
+  - Daniel Croll
+  publisher: openRxiv
+  date: '2026-12-02'
+  link: https://doi.org/hcvh65
+  type: preprint
+  image: /images/pub_images/770197.png
+  tags:
+  - bioRxiv
+  - software
   plugin: sources.py
   file: sources.yaml
