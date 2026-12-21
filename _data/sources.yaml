@@ -969,11 +969,13 @@
   image: /images/pub_images/769689.png
   tags:
    - bioRxiv
+   - Zymoseptoria
 - id: doi:10.64898/2026.11.27.769675
   type: preprint
   image: /images/pub_images/769675.png
   tags:
    - bioRxiv
+   - Zymoseptoria
 - id: doi:10.64898/2026.11.30.770197
   type: preprint
   image: /images/pub_images/770197.png
