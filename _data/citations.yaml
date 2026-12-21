@@ -3977,6 +3977,7 @@
   image: /images/pub_images/769689.png
   tags:
   - bioRxiv
+  - Zymoseptoria
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.64898/2026.11.27.769675
@@ -3993,6 +3994,7 @@
   image: /images/pub_images/769675.png
   tags:
   - bioRxiv
+  - Zymoseptoria
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.64898/2026.11.30.770197
