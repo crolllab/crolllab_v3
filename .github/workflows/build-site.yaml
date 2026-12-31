@@ -28,6 +28,9 @@ jobs:
 
       - name: Checkout branch contents
         uses: actions/checkout@v6.0.3
+        with:
+          # use latest branch state, including citations committed earlier in the same run
+          ref: ${{ github.ref_name }}
 
       - name: Install Ruby packages
         uses: ruby/setup-ruby@v1.313.0
