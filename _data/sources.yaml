@@ -987,5 +987,17 @@
   image: /images/pub_images/634825.png
   tags: 
     - Fusarium
+#- id: doi:10.64898/2026.12.23.776366
+#  type: preprint
+#  image: /images/pub_images/776366.png
+#  tags: 
+#   - bioRxiv
+#   - DNA language model
+- id: doi:10.64898/2026.12.19.774822
+  type: preprint
+  image: /images/pub_images/774822.png
+  tags: 
+   - bioRxiv
+   - Colletotrichum
+   - TEs
 ### bioR Wided
-### bioR Hanna 2nd chap
