@@ -1642,7 +1642,7 @@
   - Daniel Croll
   - Ian R. Sanders
   publisher: Ecology Letters
-  date: '2005-11-22'
+  date: '2005-11-18'
   link: https://doi.org/b92hs8
   type: paper
   image: https://onlinelibrary.wiley.com/cms/asset/cfbcd60a-0743-4214-ad3d-918ebb148be4/ele_853_f1.gif
@@ -4034,5 +4034,30 @@
   image: /images/pub_images/634825.png
   tags:
   - Fusarium
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.12.19.774822
+  title: "Mobile elements and accessory regions drive diversification of the clonal\
+    \ fungal plant pathogen\n                  <i>Colletotrichum lupini</i>"
+  authors:
+  - Joris A. Alkemade
+  - Michael Schneider
+  - Verena Simon-Kutscher
+  - Ivan Skakov
+  - "Andr\xE1s Patyi"
+  - Simona Crivelli
+  - Samuel T. Horsfield
+  - "Micha\u0142 Ksi\u0105\u017Ckiewicz"
+  - Mariateresa Lazzaro
+  - Daniel Croll
+  publisher: openRxiv
+  date: '2026-12-22'
+  link: https://doi.org/hc2mbb
+  type: preprint
+  image: /images/pub_images/774822.png
+  tags:
+  - bioRxiv
+  - Colletotrichum
+  - TEs
   plugin: sources.py
   file: sources.yaml
